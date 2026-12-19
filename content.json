@@ -1,0 +1,102 @@
+{
+  "title": "Marco Pollo",
+  "description": "Witness the journey of an explorer going through ongoing adventures.",
+  "url": "",
+  "copyright": "© 2026 MetalMadCat",
+
+  "social": {
+    "Facebook": "",
+    "Instagram": "",
+    "X": "",
+    "YouTube": "",
+    "TikTok": ""
+  },
+  "support": {
+    "Ko-fi": "https://ko-fi.com/danielgorosito",
+    "Mercado Pago": ""
+  },
+  "shop": "",
+
+  "seasons": [
+    ["Unexpected Encounter at ABC Hours", "Baba Yaga Tea 300", "Awkward Afterwards"],
+    [],
+    []
+  ],
+
+  "characters": [
+    { "id": "baba-yaga-tea-300", "name": "Baba-Yaga Tea-300", "text": {} },
+    {
+      "id": "x-ranters",
+      "name": "X-Ranters",
+      "text": {
+        "Origins": [
+          "Challenged by the legitimacy of its body features, a bug order disposed of one of its kind.",
+          "In the eyes of the Order, they concluded that its wings were lacking the proper V-shape structure to be considered a “true bug” among them.",
+          "In retaliation, the debatable one cursed the Order with a spell, turning them into wingless mechanical creatures. This is how a new species emerged, and what we know today as X-Ranters."
+        ],
+        "Involvement": [
+          "It is said that X-Ranters can be found through Inconsistent Lanes. In these lands logic has no place. In order to go across you will need a trick or two ’til the next gate, or so that is what was said from those who lived to tell the tale."
+        ]
+      }
+    },
+    {
+      "id": "tempertors",
+      "name": "Tempertors",
+      "text": {
+        "Origins": [
+          "Ever since “The Sugary Act” was signed (pre-neutralized era), Governor Lumber Arcymbaum declared Sugary Lands to all regions in sight. Even small villages away from the Seven Ponds had to obey the new rule.",
+          "This demanded from all villagers to remain sugary as a sign of “loyalty” to its governor. However, for those who were found tasting salty things, the maximum severity imposed to villagers was making them lose their ability to taste. At worst case (and highest consequence of all) villagers were turned into mechanical creatures through the magical spell of Temper Torment. As years continued, groups turning against sugary became as frequent. It was not until the night of “The Tempers Revolt” that the largest group of them was officially known as “Tempertors”, making them a new species that would continue growing (evolving) off Sugary Lands."
+        ],
+        "Backstory": [
+          "What do you do when your kingdom is sugary but your people are going across salty lakes? Most villagers would obey but some would rather taste salt at all cost. Whenever this happens, Lumber forgives their lives but under one condition: the ability of taste is removed from their soul. Under extreme cases, turned into creatures or sent off to remote lands."
+        ],
+        "Type of units": ["Skitter (electric)", "Ho-Hover (wind)", "Torch (fire)"]
+      }
+    },
+    {
+      "id": "star-face",
+      "name": "Porcu-Punk “Star Face”",
+      "text": {
+        "Origins": [
+          "Porcu-Punks are one of the many species to be found in the remote lands near the Seven Ponds of Cascadia.",
+          "Small in size but easily spotted in dark forests due to their armor, which shines during moonlight with a unique fluorescent glow that can be seen from afar."
+        ],
+        "Backstory": [
+          "This particular Porcu-Punk is “Star Face”. Unlike the rest of his tribe, he wears a mask and has never been seen without it. According to him, his face looks like a star, so it would make no difference removing it. Also: keeps him warm.",
+          "Taking a long shower by the river caused him to get lost from his group. This brought him to the mirror where now he is trapped, unable to know the way out of it."
+        ],
+        "Abilities": [
+          "Told by his mom his spikes might be special. However, what she never told him is what was so special about it. Whoever is stung by the spikes will find out in no time.",
+          "While its sculptor remains unknown, it is said that one of the key tools building the statue of Cilantrus (most known landmark within the Seven Ponds) was possibly made from a magical ancient Porcu-Punk quill. There are nearly 30,000 ancient quills spread all over in the dark forests and one of them could just be the magical one. There is little evidence to this theory and no records of a magical quill has ever been found."
+        ]
+      }
+    },
+    {
+      "id": "jarkpeek-twins",
+      "name": "Jarkpeek Twins: Joe & Jeremy",
+      "text": {
+        "Origins": [
+          "Originally the twins belong to Sugary Lands, where flavors are worshipped and honored like kings and queens. Anything sweet is seen as a national treasure and worth pursuing.",
+          "You could say their home must have been most exquisite."
+        ],
+        "Backstory": [
+          "The Jarkpeek Twins are one of many souls that are trapped within a mirror either by chance, punishment or simply by a terrible mistake. Unlike other souls, they were primarily drawn to it when going on a quest for sweets. Before they could bring back the sugary items to their village, a Porcu-Punk struck them with its spikes. These were not ordinary spikes but spikes from Star Face."
+        ],
+        "Abilities": [
+          "The effects of the sting had different consequences for each twin.",
+          "In one, the immediate effect was finding solutions, whereas to his counterpart the effect was the ability to find problems.",
+          "Because of this, they could never return to their village. Every time a solution arose, a new problem arrived making it nearly impossible to consider a way back home.",
+          "As time goes by the effects of the sting may vary: whoever finds solutions will find it in small things, and whoever finds problems will see it only in big things. (Further dilemma revealed in future events.)"
+        ]
+      }
+    }
+  ],
+
+  "about": [
+    "Marco Pollo is an original puppet character created by artist Nick Hilligoss. Latex build-up and cushion foam over wire. His first appearance was performing at “O Pollo Mio”, a mini-short that was a response to a word prompt challenge with a tight deadline.",
+    "These mini-shorts had an impact on me. They inspired me to create puppets of my own. They made me dream that perhaps one day I could become a filmmaker and animator.",
+    "After all these years nothing makes me happier but to come up with some kind of tribute for him. Honoring his work in the best way possible. Something beyond one single drawing. Therefore, what started as “easter eggs” showing Marco here and there, back in Inktober 2025, paved the way to the creation of “Marco Pollo: Postal Episodes”.",
+    "So, here we are. Let me end with a quote. “Ayer deseo, hoy realidad” (Ricardo Iorio)"
+  ],
+  "extras": []
+}

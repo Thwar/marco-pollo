@@ -1,0 +1,82 @@
+@font-face { font-family: Comic; src: url(comic.woff2) format("woff2"); font-display: swap; }
+* { box-sizing: border-box; }
+html { background: #d8cfba url(background.jpg) center / cover fixed; }
+body { margin: 0 auto; max-width: 1190px; padding: 0 20px; color: #000; font: 17px/1.6 Helvetica, Arial, sans-serif; }
+img { max-width: 100%; height: auto; }
+ul { list-style: none; margin: 0; padding: 0; }
+a { color: #3b6294; text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible { outline: 3px solid #f2a71b; outline-offset: 3px; border-radius: 4px; }
+h1, h2 { line-height: 1.25; text-wrap: balance; }
+h1 { margin: 0 0 24px; font-size: 27px; text-align: center; }
+h2 { margin: 28px 0 8px; font-size: 20px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+header { padding: 44px 0 36px; text-align: center; }
+header img { display: block; margin: auto; }
+.box { background: #fff; border-radius: 15px; margin-bottom: 20px; }
+main { padding: 28px 24px 40px; }
+footer { padding: 4px 0 28px; text-align: center; font-size: 14px; }
+
+nav, nav ul { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; }
+nav { gap: 8px 28px; padding: 16px 20px; }
+nav ul { gap: 4px 12px; }
+nav a { font: 18px/1 Comic, sans-serif; text-transform: uppercase; }
+nav ul a:not(.social) { display: block; padding: 10px 8px; }
+nav a[aria-current] { color: #d3202a; }
+.social { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 8px; color: #fff; }
+.social svg { width: 20px; fill: currentColor; }
+.facebook { color: #0866ff; }
+.youtube { color: #f00; }
+.facebook svg, .youtube svg { width: 32px; }
+.instagram { background: linear-gradient(45deg, #fdb13b, #f4413e 45%, #c32aa3 70%, #7638fa); }
+.x, .tiktok { background: #000; }
+
+.welcome { display: grid; grid-template-columns: minmax(185px, 1fr) minmax(0, 560px) minmax(185px, 1fr); gap: 24px; }
+.welcome > img { grid-column: 2; width: 100%; }
+.welcome aside { align-self: end; }
+.welcome h2 { margin: 0 0 10px; font-size: 15px; text-transform: uppercase; }
+.support { display: flex; align-items: center; gap: 10px; width: fit-content; padding: 6px 0; color: #1d1d1b; font-size: 20px; font-weight: bold; white-space: nowrap; }
+.support svg { flex: none; width: 38px; }
+.kofi svg { fill: #ff5e1a; }
+.mercadopago { color: #0a0080; }
+.mercadopago svg { fill: #00a5e4; }
+
+.seasons { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px 48px; }
+.seasons h2 { margin: 0 0 16px; text-align: center; text-transform: uppercase; }
+.seasons section > p { text-align: center; color: #666; }
+.seasons ul { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.seasons a { display: block; font-size: 14px; line-height: 1.35; }
+.seasons img { display: block; width: 100%; aspect-ratio: 587 / 727; object-fit: cover; margin-bottom: 8px; box-shadow: 0 2px 4px #0003; }
+.seasons b { display: block; font-size: 16px; }
+
+.reader { max-width: 800px; margin: auto; }
+.reader img { display: block; width: 100%; }
+.steps { display: grid; grid-template-columns: 1fr auto 1fr; gap: 12px; max-width: 800px; margin: 28px auto 0; font-weight: bold; }
+.steps :last-child { text-align: right; }
+
+.characters { display: flex; flex-wrap: wrap; justify-content: center; gap: 36px 48px; }
+.characters li { width: 250px; text-align: center; }
+.characters img { display: block; width: 100%; height: 240px; object-fit: contain; margin-bottom: 10px; }
+.character { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 48px; max-width: 1000px; margin: auto; }
+.character > img { width: 100%; }
+.character h1 { text-align: left; margin-bottom: 8px; }
+.text { max-width: 680px; margin: auto; }
+.centered { text-align: center; }
+.centered .support { margin: auto; }
+
+@media (max-width: 800px) {
+  body { padding: 0 10px; }
+  header { padding: 28px 10px 24px; }
+  nav { padding: 12px 6px; }
+  nav ul { gap: 0 6px; }
+  nav ul + ul { gap: 14px; }
+  main { padding: 24px 16px 32px; }
+  .welcome, .seasons, .character { grid-template-columns: 1fr; }
+  .welcome > img { grid-column: 1; }
+  .welcome aside { justify-self: center; }
+  .character { gap: 20px; }
+  .character > img { max-width: 260px; margin: auto; }
+  .character h1 { text-align: center; }
+  .reader { margin: 0 -16px; }
+}
