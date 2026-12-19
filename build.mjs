@@ -74,7 +74,7 @@ ${body}
 }
 
 rmSync(OUT, { recursive: true, force: true });
-for (const dir of ['assets', 'comics', 'characters']) cpSync(dir, join(OUT, dir), { recursive: true });
+for (const dir of ['assets', 'comics', 'characters', 'extras']) if (existsSync(dir)) cpSync(dir, join(OUT, dir), { recursive: true });
 
 // Home
 const support = Object.entries(c.support).map(([n, url]) =>
@@ -126,9 +126,13 @@ ${text.map(([h, list]) => `<h2>${esc(h)}</h2>\n${paras(list)}`).join('\n') || '<
 
 // Text pages
 page('about.html', 'About', `<div class="text"><h1>About</h1>\n${paras(c.about)}</div>`);
-page('shop.html', 'Shop', `<div class="text centered"><h1>Shop</h1>\n${c.shop ? link('Shop', c.shop, 'support', 'Visit the shop') : (missing.push('Shop link'), '<p>Opening soon.</p>')}</div>`);
-if (!c.extras.length) missing.push('Extras content');
-page('extras.html', 'Extras', `<div class="text centered"><h1>Extras</h1>\n${paras(c.extras.length ? c.extras : ['Coming soon.'])}</div>`);
+page('shop.html', 'Shop', `<div class="text centered"><h1>Shop</h1>\n${paras(c.shop.text)}
+${c.shop.url ? link('Shop', c.shop.url, 'support', 'Visit the shop') : ''}</div>`);
+// Each extra has a title, plus any of: text, image (a file in extras/) and link.
+page('extras.html', 'Extras', `<div class="text centered"><h1>Extras</h1>\n${c.extras.map(x => `<section><h2>${esc(x.title)}</h2>
+${x.image ? img(`extras/${x.image}`, '', x.title, 'loading="lazy"') : ''}
+${paras(x.text ?? [])}
+${x.link ? `<p><a href="${esc(x.link)}">${esc(x.linkText ?? 'Watch')}</a></p>` : ''}</section>`).join('\n')}</div>`);
 if (!c.url) missing.push('url (the final web address; until it is set, search engines skip the site and shared links show no picture)');
 
 // Check: every local link and image in every page must exist.

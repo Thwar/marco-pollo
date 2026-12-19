@@ -5,17 +5,23 @@
   "copyright": "© 2026 MetalMadCat",
 
   "social": {
-    "Facebook": "",
-    "Instagram": "",
-    "X": "",
-    "YouTube": "",
-    "TikTok": ""
+    "Facebook": "https://www.facebook.com/profile.php?id=61589290073620",
+    "Instagram": "https://www.instagram.com/im.marcopollo/",
+    "X": "https://x.com/MetalMadCat",
+    "YouTube": "https://www.youtube.com/@StopmoNick",
+    "TikTok": "https://www.tiktok.com/@marcopollopostal"
   },
   "support": {
     "Ko-fi": "https://ko-fi.com/danielgorosito",
-    "Mercado Pago": ""
+    "Mercado Pago": "https://link.mercadopago.com.ar/danielgorosito"
   },
-  "shop": "",
+  "shop": {
+    "url": "",
+    "text": [
+      "Opening soon! First up: stickers of Marco’s adventures and characters.",
+      "Next: coffee mugs and T-shirts. And when Season 1 is complete, the printed book."
+    ]
+  },
 
   "seasons": [
     ["Unexpected Encounter at ABC Hours", "Baba Yaga Tea 300", "Awkward Afterwards"],
@@ -98,5 +104,7 @@
     "After all these years nothing makes me happier but to come up with some kind of tribute for him. Honoring his work in the best way possible. Something beyond one single drawing. Therefore, what started as “easter eggs” showing Marco here and there, back in Inktober 2025, paved the way to the creation of “Marco Pollo: Postal Episodes”.",
     "So, here we are. Let me end with a quote. “Ayer deseo, hoy realidad” (Ricardo Iorio)"
   ],
-  "extras": []
+  "extras": [
+    { "title": "Posters and drawings", "text": ["Coming soon."] }
+  ]
 }

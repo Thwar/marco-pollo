@@ -14,6 +14,9 @@ All of this can be done on github.com with "Add file" and the pencil button. If 
 
 **Change the welcome drawing:** replace `assets/welcome.jpg`.
 **Add a character:** put the drawing at `characters/their-name.png` and add an entry with `"id": "their-name"`.
+**Add something to Extras:** put the picture in `extras/` and add an entry under `extras` in `content.json`, for example
+`{ "title": "Poster", "image": "poster.jpg", "text": ["A few words."], "link": "https://..." }`. Only `title` is required.
+**Open the shop:** put its address in `shop.url`. The "Visit the shop" button appears by itself.
 **Before going live:** set `url` to the final address (with `https://`), so search engines list it and shared links show a picture.
 
 Font: Shantell Sans (SIL Open Font License). Icons: Simple Icons (CC0).
